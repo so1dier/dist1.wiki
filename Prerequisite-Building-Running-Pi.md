@@ -1,0 +1,1 @@
+Download Etcher to burn raspbian image to sd card
